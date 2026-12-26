@@ -2,11 +2,13 @@
 
 Eat your tiffin in the middle of class without the teacher catching you. A small browser game about Indian school days.
 
+**[Play it now](https://tiffin-thief.vercel.app)** on a phone or laptop.
+
 ![The classroom, with the class monitor turning round to peek](preview.png)
 
 ## Play
 
-Download `index.html` and double-click it. It is one file, needs no install and works offline.
+Open [tiffin-thief.vercel.app](https://tiffin-thief.vercel.app), or download `index.html` and double-click it. It is one file, needs no install and works offline.
 
 - **Hold a food to eat** with the mouse, a finger, or keys 1-3. Let go to swallow.
 - **Let go when the chalk stops.** The teacher is about to turn.
