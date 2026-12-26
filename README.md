@@ -33,3 +33,7 @@ They check the rules and use simulated players to check that each day is winnabl
 ## Credits
 
 Handwriting font: [Kalam](https://fonts.google.com/specimen/Kalam), © 2014 Indian Type Foundry, SIL Open Font License 1.1.
+
+## Licence
+
+The game is [MIT licensed](LICENSE). The embedded Kalam font keeps its own licence, the SIL Open Font License 1.1.
